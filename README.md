@@ -1,17 +1,26 @@
-# iOS Launcher (Samsung Galaxy S26 FE - Android)
+# iOS Launcher — Samsung Galaxy S26 FE
 
-Bu proje, bilgisayarınıza Android Studio kurmadan doğrudan **GitHub Actions** üzerinden otomatik `.apk` üretebilmeniz için hazırlanmıştır.
+Android launcher built with Kotlin and Jetpack Compose, aiming for an iOS-inspired home screen.
 
-## Özellikler
-- iOS tarzı yumuşatılmış kare (squircle) uygulama ikonları ve 4 sütunlu sayfalı ana ekran
-- Cam efektli (glassmorphism) alt Dock
-- **Spotlight Arama** ("Ara" butonu ile anlık uygulama arama)
-- **Uygulama Arşivi (App Library)** (en sağ sayfada alfabetik arama ve liste)
-- **Denetim Merkezi (Control Center)** (sağ üst kısayol ile Wi-Fi, Bluetooth, Ayarlar ve Medya Sesi kontrolü)
-- Sistem duvar kağıdını doğrudan arka planda gösterme
+## Implemented in the first scaffold
+- Android Home/Launcher activity registration
+- Installed launchable app discovery and app grid
+- Live digital clock
+- Live date/calendar tile
+- Translucent glass-style dock
+- Basic app search field
 
-## GitHub Üzerinden APK Alma Adımları
-1. GitHub'da yeni bir depo (Repository) oluşturun (ör. `ios-launcher`).
-2. Bu ZIP dosyasını açın ve içindeki tüm dosya/klasörleri (`.github` klasörü dahil) GitHub deponuza yükleyin.
-3. Deponuzda üst menüden **Actions** sekmesine girin. `Build iOS Launcher APK` işinin yeşil tik almasını bekleyin (yaklaşık 2-3 dakika).
-4. İşin içine tıklayın, en alttaki **Artifacts** bölümünden **`iOS-Launcher-APK`** dosyasına tıklayıp indirin, içindeki `app-debug.apk` dosyasını telefonunuza kurun.
+## Next development steps
+- Live weather tile (location permission + weather provider)
+- Analog clock face
+- App Library and Spotlight search
+- Drag-and-drop icon arrangement
+- Android AppWidgetHost support
+- Control Center-inspired quick panel
+- User customization and GitHub Actions APK builds
+
+## Build
+Open the project in Android Studio, allow Gradle sync, then run the app configuration on an Android device.
+Select iOS Launcher as the default Home app in Android settings to use it as your launcher.
+
+This is an Android launcher inspired by iOS visual conventions; it does not replace or modify the Android operating system.
